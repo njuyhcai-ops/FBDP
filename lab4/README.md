@@ -278,6 +278,11 @@ History Server 上这一次提交已经结束。应用 `FinExp4`，编号 `local
 │   ├── result2_2                  任务 2.2，每种证件类型 AUM 前 3 名，51 行
 │   ├── result2_3                  任务 2.3，五个产品档
 │   └── result3_1                  任务 3，测试集预测，85539 行
+└── screenshots/
+    ├── history-server.png         History Server 上 FinExp4 已完成
+    ├── spark-jobs.png             Jobs 页面，60 个 job 都完成
+    ├── roc.png                    测试集 ROC，图上 AUC 0.7487
+    └── roc.svg                    程序画出的同一条曲线
 ```
 
 | 文件 | 行数 | 一行的内容 |
